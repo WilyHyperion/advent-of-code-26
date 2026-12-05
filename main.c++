@@ -21,6 +21,7 @@ int main(int argc, char* argv[]) {
                 break;
             case 2:
                 day02::run(input_path);
+                break;
             default:
                 std::cerr << "Day " << day << " is not implemented yet.\n";
                 return 1;
